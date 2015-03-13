@@ -7,3 +7,5 @@ http://protege.stanford.edu/publications/ontology_development/ontology101.pdf
 https://www.slideshare.net/barambi/ss-1514567
 
 http://blog.diquest.com/187
+
+http://www.slideshare.net/saltluxzinyus/ibm-apple
